@@ -1,0 +1,6 @@
+*.exe
+*.save
+*.save.*
+CaveToCosmos-error.txt
+build-check/
+.claude/
